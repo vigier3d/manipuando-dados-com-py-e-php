@@ -1,0 +1,19 @@
+# Importa biblioteca para argumentos do terminal
+import sys
+
+# Simulando conexão com banco (poderia usar MySQL real)
+# Aqui é um "banco fictício"
+usuarios = {
+    "admin": "1234",
+    "rafael": "9999"
+}
+
+# Recebe dados vindos do PHP
+nome = sys.argv[1]
+senha = sys.argv[2]
+
+# Validação
+if nome in usuarios and usuarios[nome] == senha:
+    print("OK")  # Retorno para o PHP
+else:
+    print("ERRO")
